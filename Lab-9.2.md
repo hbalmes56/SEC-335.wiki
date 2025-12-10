@@ -2,8 +2,6 @@
 
 ***
 
-## Part 1
-
  - Use **nslookup** to find the IP address
  - **nmap** shows any open ports
 
@@ -42,3 +40,7 @@
 ***
 
  - I had a couple issues with this lab and had to consult a couple different people for help actually. Seraphim and Michael helped me out a little in giving me tips and how to get around some of my problems and where to look. I noticed my SQL wasn't working how I wanted it to but I think I have some issues when it comes to injection. All in all I think I got everything needed for this lab correctly though.
+
+***
+
+### END OF LAB
